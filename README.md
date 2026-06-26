@@ -2,14 +2,14 @@
 
 My categorized GitHub stars — organized by topic for easy exploration.
 
-**769 repositories** across **20 categories**. _Last updated: 2026-06-26._
+**771 repositories** across **20 categories**. _Last updated: 2026-06-26._
 
 > Within each category, repositories are sorted by star count. ⭐ = GitHub stars at time of indexing.
 
 ## Contents
 
-- 🔌 [MCP Servers and Tools](#mcp-servers-and-tools) (68)
-- 🤖 [Claude Code Skills, Subagents and Plugins](#claude-code-skills-subagents-and-plugins) (175)
+- 🔌 [MCP Servers and Tools](#mcp-servers-and-tools) (69)
+- 🤖 [Claude Code Skills, Subagents and Plugins](#claude-code-skills-subagents-and-plugins) (176)
 - 👩‍💻 [AI Coding Agents and Assistants](#ai-coding-agents-and-assistants) (50)
 - 🕸️ [AI Agents and Frameworks](#ai-agents-and-frameworks) (110)
 - 🧠 [LLMs, Inference and Model Serving](#llms-inference-and-model-serving) (42)
@@ -80,6 +80,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[campfirein/byterover-cli](https://github.com/campfirein/byterover-cli)** — ByteRover CLI (brv) - The portable memory layer for  autonomous coding agents (formerly Cipher) _(⭐ 4.9k · TypeScript)_
 - **[openclaw/Peekaboo](https://github.com/openclaw/Peekaboo)** — Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models. _(⭐ 4.8k · Swift)_
 - **[dograh-hq/dograh](https://github.com/dograh-hq/dograh)** — Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support. _(⭐ 4.6k · Python)_
+- **[every-app/open-seo](https://github.com/every-app/open-seo)** — Open source alternative to Semrush and Ahrefs _(⭐ 2.8k · TypeScript)_
 - **[RhysSullivan/executor](https://github.com/RhysSullivan/executor)** — The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment. _(⭐ 2.4k · TypeScript)_
 - **[tractorjuice/arc-kit](https://github.com/tractorjuice/arc-kit)** — The Enterprise Architecture Governance Harness — strategy, architecture, delivery, and assurance for AI coding assistants _(⭐ 2k · JavaScript)_
 - **[ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)** — Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration. _(⭐ 2k · Python)_
@@ -156,6 +157,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** — Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more _(⭐ 22k · TypeScript)_
 - **[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)** — Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork _(⭐ 22k · Python)_
 - **[phuryn/pm-skills](https://github.com/phuryn/pm-skills)** — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth. _(⭐ 21.1k)_
+- **[JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** — Clone any website with one command using AI coding agents _(⭐ 20.9k · TypeScript)_
 - **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — 337 Claude Code skills & agent skills & plugins (30+ Agents, 70+ custom commands, 330+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills. _(⭐ 19.1k · Python)_
 - **[decolua/9router](https://github.com/decolua/9router)** — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. _(⭐ 18.5k · JavaScript)_
 - **[webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)** — Create polished demo videos without editing skills. Mac/Windows/Linux _(⭐ 18.1k · TypeScript)_
