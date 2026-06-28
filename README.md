@@ -2,32 +2,32 @@
 
 My categorized GitHub stars — organized by topic for easy exploration.
 
-**769 repositories** across **20 categories**. _Last updated: 2026-06-26._
+**800 repositories** across **20 categories**. _Last updated: 2026-06-28._
 
 > Within each category, repositories are sorted by star count. ⭐ = GitHub stars at time of indexing.
 
 ## Contents
 
 - 🔌 [MCP Servers and Tools](#mcp-servers-and-tools) (68)
-- 🤖 [Claude Code Skills, Subagents and Plugins](#claude-code-skills-subagents-and-plugins) (175)
-- 👩‍💻 [AI Coding Agents and Assistants](#ai-coding-agents-and-assistants) (50)
-- 🕸️ [AI Agents and Frameworks](#ai-agents-and-frameworks) (110)
-- 🧠 [LLMs, Inference and Model Serving](#llms-inference-and-model-serving) (42)
+- 🤖 [Claude Code Skills, Subagents and Plugins](#claude-code-skills-subagents-and-plugins) (177)
+- 👩‍💻 [AI Coding Agents and Assistants](#ai-coding-agents-and-assistants) (51)
+- 🕸️ [AI Agents and Frameworks](#ai-agents-and-frameworks) (112)
+- 🧠 [LLMs, Inference and Model Serving](#llms-inference-and-model-serving) (45)
 - 📚 [RAG, Memory and Vector Search](#rag-memory-and-vector-search) (8)
 - ✍️ [Prompt Engineering and Context](#prompt-engineering-and-context) (8)
-- 🎨 [Generative Media](#generative-media) (23)
-- 🛡️ [OSINT, Recon and Security](#osint-recon-and-security) (56)
+- 🎨 [Generative Media](#generative-media) (24)
+- 🛡️ [OSINT, Recon and Security](#osint-recon-and-security) (57)
 - 🎮 [Games and Emulators](#games-and-emulators) (16)
-- 📊 [Data, ML and Notebooks](#data-ml-and-notebooks) (15)
+- 📊 [Data, ML and Notebooks](#data-ml-and-notebooks) (18)
 - ⚙️ [Automation and Workflows](#automation-and-workflows) (4)
-- 🛠️ [Developer Tools and CLI](#developer-tools-and-cli) (24)
-- 🌐 [Web, Frontend and UI](#web-frontend-and-ui) (25)
-- 🗄️ [APIs, Backend and Databases](#apis-backend-and-databases) (11)
-- 🕵️ [Privacy, Networking and Anti-Censorship](#privacy-networking-and-anti-censorship) (14)
-- 📦 [Self-Hosting, DevOps and Infra](#self-hosting-devops-and-infra) (9)
+- 🛠️ [Developer Tools and CLI](#developer-tools-and-cli) (27)
+- 🌐 [Web, Frontend and UI](#web-frontend-and-ui) (27)
+- 🗄️ [APIs, Backend and Databases](#apis-backend-and-databases) (14)
+- 🕵️ [Privacy, Networking and Anti-Censorship](#privacy-networking-and-anti-censorship) (15)
+- 📦 [Self-Hosting, DevOps and Infra](#self-hosting-devops-and-infra) (11)
 - 📖 [Awesome Lists and Learning](#awesome-lists-and-learning) (25)
-- ✅ [Apps and Productivity](#apps-and-productivity) (9)
-- 🧩 [Other](#other) (77)
+- ✅ [Apps and Productivity](#apps-and-productivity) (13)
+- 🧩 [Other](#other) (80)
 
 ---
 
@@ -105,7 +105,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Claude Code Skills, Subagents and Plugins
-
 - **[obra/superpowers](https://github.com/obra/superpowers)** — An agentic skills framework & software development methodology that works. _(⭐ 238.9k · Shell)_
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — The agent that grows with you _(⭐ 203.2k · Python)_
 - **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. _(⭐ 182.4k)_
@@ -225,8 +224,8 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[iannuttall/claude-agents](https://github.com/iannuttall/claude-agents)** — Custom subagents to use with Claude Code. _(⭐ 2.1k)_
 - **[code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex)** — The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex. _(⭐ 2k · TypeScript)_
 - **[ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide)** — AI system design guide for engineers building production AI systems and evals. _(⭐ 1.9k)_
+- **[Forward-Future/loopy](https://github.com/Forward-Future/loopy)** — A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. _(⭐ 1.9k · JavaScript)_
 - **[yetone/native-feel-skill](https://github.com/yetone/native-feel-skill)** — An Agent Skill for designing cross-platform desktop apps that feel native — distilled from Raycast's 2.0 deep-dive and reverse engineering of Raycast Beta.app. Eight architectural tenets, four-layer architecture, WebKit/WebView2 survival guide, 75-item ship audit. _(⭐ 1.8k)_
-- **[Forward-Future/loop-library](https://github.com/Forward-Future/loop-library)** — A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows. _(⭐ 1.7k · JavaScript)_
 - **[abilzerian/LLM-Prompt-Library](https://github.com/abilzerian/LLM-Prompt-Library)** — A playground of highly experimental prompts, Jinja2 templates & scripts for machine intelligence models from OpenAI, Anthropic, DeepSeek, Meta, Mistral, Google, xAI & others. Author: Alex Bilzerian (2022-present). _(⭐ 1.6k · Jinja)_
 - **[Memento-Teams/Memento-Skills](https://github.com/Memento-Teams/Memento-Skills)** — Memento-Skills: Let Agents Design Agents _(⭐ 1.5k · Python)_
 - **[DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove)** — Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes. _(⭐ 1.5k · TypeScript)_
@@ -239,9 +238,11 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[mProjectsCode/obsidian-meta-bind-plugin](https://github.com/mProjectsCode/obsidian-meta-bind-plugin)** — A plugin for Obsidian to make your notes interactive with inline input fields, metadata displays, and buttons. _(⭐ 971 · TypeScript)_
 - **[sentient-agi/EvoSkill](https://github.com/sentient-agi/EvoSkill)** — EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance. _(⭐ 967 · Python)_
 - **[ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills)** — Agent Skills for Solopreneurs _(⭐ 941 · Python)_
+- **[rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills)** — A curated collection of Agent Skills for Google Antigravity _(⭐ 940 · JavaScript)_
 - **[Agent-Field/SWE-AF](https://github.com/Agent-Field/SWE-AF)** — Autonomous software engineering fleet of AI agents for production-grade PRs on AgentField: plan, code, test, and ship. _(⭐ 886 · Python)_
 - **[openclaw/agent-skills](https://github.com/openclaw/agent-skills)** — Useful skills for agents and claws. _(⭐ 844 · Python)_
 - **[warpdotdev/oz-skills](https://github.com/warpdotdev/oz-skills)** _(⭐ 813 · Python)_
+- **[hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)** — 🚀 A real-time monitoring dashboard for Claude Code, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, and WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, and an interactive web UI/MacOS/Windows native app. _(⭐ 706 · TypeScript)_
 - **[google-gemma/gemma-skills](https://github.com/google-gemma/gemma-skills)** — Skills for the Gemma and model/agent interactions _(⭐ 641 · Python)_
 - **[adaline/gateway](https://github.com/adaline/gateway)** — The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 200+ LLMs. _(⭐ 599 · TypeScript)_
 - **[duolahypercho/fusion-fable](https://github.com/duolahypercho/fusion-fable)** — Fuse two frontier models into one Fable-tier answer: Opus 4.8 drafts, a second model (Opus 4.8 or GPT-5.5 via codex) checks, Opus fuses. A Claude Code skill. _(⭐ 412 · Shell)_
@@ -285,8 +286,8 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## AI Coding Agents and Assistants
-
 - **[openclaw/openclaw](https://github.com/openclaw/openclaw)** — Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 _(⭐ 380.5k · TypeScript)_
+- **[anomalyco/opencode](https://github.com/anomalyco/opencode)** — The open source coding agent. _(⭐ 180k · TypeScript)_
 - **[github/spec-kit](https://github.com/github/spec-kit)** — 💫 Toolkit to help you get started with Spec-Driven Development _(⭐ 115.6k · Python)_
 - **[openai/codex](https://github.com/openai/codex)** — Lightweight coding agent that runs in your terminal _(⭐ 93.8k · Rust)_
 - **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. _(⭐ 93.3k)_
@@ -340,7 +341,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## AI Agents and Frameworks
-
 - **[microsoft/markitdown](https://github.com/microsoft/markitdown)** — Python tool for converting files and office documents to Markdown. _(⭐ 159.3k · Python)_
 - **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. _(⭐ 115.9k · Shell)_
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** — 100+ AI Agent & RAG apps you can actually run — clone, customize, ship. _(⭐ 115.6k · Python)_
@@ -380,6 +380,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[browser-use/web-ui](https://github.com/browser-use/web-ui)** — 🖥️ Run AI Agent in your browser. _(⭐ 16.1k · Python)_
 - **[browser-use/browser-harness](https://github.com/browser-use/browser-harness)** — Browser Harness | Self-healing harness that enables LLMs to complete any task. _(⭐ 15.4k · Python)_
 - **[nesquena/hermes-webui](https://github.com/nesquena/hermes-webui)** — Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! _(⭐ 15k · Python)_
+- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** — "Vibe-Trading: Your Personal Trading Agent" _(⭐ 13.9k · Python)_
 - **[amir20/dozzle](https://github.com/amir20/dozzle)** — Realtime log viewer for containers.  Supports Docker, Swarm and K8s. _(⭐ 13.4k · Go)_
 - **[nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)** — Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator. _(⭐ 13.4k · TypeScript)_
 - **[Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium)** — An API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) _(⭐ 12.1k · Python)_
@@ -403,6 +404,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)** — AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10. _(⭐ 4.5k · Python)_
 - **[serenakeyitan/awesome-notebookLM-prompts](https://github.com/serenakeyitan/awesome-notebookLM-prompts)** — A curated collection of the strongest NotebookLM slide prompts sourced from the real creative underground . Your go-to resource for AI powerpoint :P _(⭐ 4k)_
 - **[Polymarket/agents](https://github.com/Polymarket/agents)** — Trade autonomously on Polymarket using AI Agents _(⭐ 3.7k · Python)_
+- **[cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering)** — Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost. _(⭐ 3.5k · JavaScript)_
 - **[minitap-ai/mobile-use](https://github.com/minitap-ai/mobile-use)** — AI agents can now use real Android and iOS apps, just like a human. _(⭐ 2.6k · Python)_
 - **[FreeU-group/FreeTodo](https://github.com/FreeU-group/FreeTodo)** — Auto-Manage Your Personal Task Context with AI. _(⭐ 2.4k · TypeScript)_
 - **[BuilderIO/agent-native](https://github.com/BuilderIO/agent-native)** — A framework for building agent-native applications. _(⭐ 2.4k · TypeScript)_
@@ -455,7 +457,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## LLMs, Inference and Model Serving
-
 - **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** — LLM inference in C/C++ _(⭐ 118.2k · C++)_
 - **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** — Implement a ChatGPT-like LLM in PyTorch from scratch, step by step _(⭐ 97.8k · Jupyter Notebook)_
 - **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** — 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. _(⭐ 92.7k · Python)_
@@ -490,6 +491,8 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[adithya-s-k/GitVizz](https://github.com/adithya-s-k/GitVizz)** — Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs. _(⭐ 449 · TypeScript)_
 - **[llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier)** _(⭐ 408 · Python)_
 - **[openai/GABRIEL](https://github.com/openai/GABRIEL)** — An official OpenAI toolkit for social scientists and data scientists to measure quantitative attributes in text, images, or audio using the GPT API. _(⭐ 402 · Jupyter Notebook)_
+- **[GautamVhavle/CatGPT-Gateway](https://github.com/GautamVhavle/CatGPT-Gateway)** — Turn your ChatGPT or Claude account into a fully working OpenAI-compatible API. No API keys needed. Supports tool calling, vision, file attachments, and image generation. _(⭐ 143 · Python)_
+- **[SwarmOne/agentic-swarm-bench](https://github.com/SwarmOne/agentic-swarm-bench)** — Open-source benchmark for LLM inference under agentic swarm workloads _(⭐ 61 · Python)_
 - **[xinity-ai/xinity-ai](https://github.com/xinity-ai/xinity-ai)** — The open-source AI platform for enterprises that can't send data to the cloud. OpenAI-compatible API, full management dashboard, zero data egress. _(⭐ 49 · TypeScript)_
 - **[kingkillery/Spreadsheet_LLM_Encoder](https://github.com/kingkillery/Spreadsheet_LLM_Encoder)** — Encodes Xcel Spreadsheets into Spreadsheet LLM Encoded JSON (Easier for LLM's to Understand) _(⭐ 21 · Python)_
 - **[chriscarrollsmith/github_repo_classifier](https://github.com/chriscarrollsmith/github_repo_classifier)** — LLM-assisted Github search to find underrated repositories for your use case _(⭐ 14 · Shell)_
@@ -498,6 +501,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[kingkillery/xinity-ai](https://github.com/kingkillery/xinity-ai)** — The open-source AI platform for enterprises that can't send data to the cloud. OpenAI-compatible API, full management dashboard, zero data egress. _(⭐ 1)_
 - **[kingkillery/TaxHacker](https://github.com/kingkillery/TaxHacker)** — Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories _(⭐ 1)_
 - **[kingkillery/TheBigEverythingPromptLibrary](https://github.com/kingkillery/TheBigEverythingPromptLibrary)** — A collection of prompts, system prompts and LLM instructions _(⭐ 1 · HTML)_
+- **[kingkillery/CatGPT-Gateway](https://github.com/kingkillery/CatGPT-Gateway)** — Turn your ChatGPT or Claude account into a fully working OpenAI-compatible API. No API keys needed. Supports tool calling, vision, file attachments, and image generation. _(⭐ 1 · Python)_
 
 [↑ Back to top](#contents)
 
@@ -528,7 +532,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Generative Media
-
 - **[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)** — A feature-rich command-line audio/video downloader _(⭐ 173.4k · Python)_
 - **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. _(⭐ 118.3k · Python)_
 - **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** — real time face swap and one-click video deepfake with only a single image _(⭐ 94.2k · Python)_
@@ -539,6 +542,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning _(⭐ 31.7k · Python)_
 - **[OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V)** — A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone _(⭐ 25.7k · Python)_
 - **[AIDC-AI/Pixelle-Video](https://github.com/AIDC-AI/Pixelle-Video)** — 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine _(⭐ 23.6k · Python)_
+- **[m-bain/whisperX](https://github.com/m-bain/whisperX)** — WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization) _(⭐ 22.7k · Python)_
 - **[navidrome/navidrome](https://github.com/navidrome/navidrome)** — 🎧 Your Personal Streaming Service _(⭐ 21.9k · Go)_
 - **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** — Open-source alternative to AI video platforms — Free AI image & video generation studio with 200+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed. _(⭐ 20.8k · JavaScript)_
 - **[charmbracelet/vhs](https://github.com/charmbracelet/vhs)** — Your CLI home video recorder 📼 _(⭐ 20.2k · Go)_
@@ -556,12 +560,12 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## OSINT, Recon and Security
-
 - **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** — A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. _(⭐ 230.3k)_
 - **[Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)** — A collection of various awesome lists for hackers, pentesters and security researchers _(⭐ 115.1k)_
 - **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** — Hunt down social media accounts by username across social networks _(⭐ 85.5k · Python)_
 - **[Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool)** — ALL IN ONE Hacking Tool For Hackers _(⭐ 77.8k · Python)_
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** — Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface _(⭐ 59.9k · TypeScript)_
+- **[NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)** — 小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫 _(⭐ 53.9k · Python)_
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — Shannon is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. _(⭐ 45.1k · TypeScript)_
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** — Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more _(⭐ 36.6k · Go)_
 - **[lissy93/web-check](https://github.com/lissy93/web-check)** — 🕵️‍♂️ All-in-one OSINT tool for analysing any website _(⭐ 33.9k · TypeScript)_
@@ -638,12 +642,13 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Data, ML and Notebooks
-
 - **[apache/superset](https://github.com/apache/superset)** — Apache Superset is a Data Visualization and Data Exploration Platform _(⭐ 73.5k · TypeScript)_
+- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. _(⭐ 71.2k · Python)_
 - **[dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io)** — Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring—all for free or enjoy our SaaS plan! _(⭐ 32.1k · Python)_
 - **[aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide)** — A one stop repository for generative AI research updates, interview resources, notebooks and much more! _(⭐ 27.9k · HTML)_
 - **[ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)** — Download market data from Yahoo! Finance's API _(⭐ 24.4k · Python)_
 - **[microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)** — ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator _(⭐ 20.9k · C++)_
+- **[dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core)** — dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications. _(⭐ 13.3k · Rust)_
 - **[NVIDIA/cosmos](https://github.com/NVIDIA/cosmos)** — NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more. _(⭐ 10.6k · Jupyter Notebook)_
 - **[huggingface/ml-intern](https://github.com/huggingface/ml-intern)** — 🤗 ml-intern: an open-source ML engineer that reads papers, trains models, and ships ML models _(⭐ 10.5k · Python)_
 - **[jitsucom/jitsu](https://github.com/jitsucom/jitsu)** — Jitsu is an open-source Segment alternative. Fully-scriptable data ingestion engine for modern data teams. Set-up a real-time data pipeline in minutes, not days _(⭐ 4.8k · TypeScript)_
@@ -654,6 +659,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[kingkillery/JustHireMe](https://github.com/kingkillery/JustHireMe)** — Local-first AI job intelligence workbench for scraping roles, ranking fit, and generating tailored application materials. _(⭐ 1)_
 - **[kingkillery/jitsu](https://github.com/kingkillery/jitsu)** — Jitsu is an open-source Segment alternative. Fully-scriptable data ingestion engine for modern data teams. Set-up a real-time data pipeline in minutes, not days _(⭐ 1)_
 - **[kingkillery/hakrawler](https://github.com/kingkillery/hakrawler)** — Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application _(⭐ 1)_
+- **[kingkillery/liteparse](https://github.com/kingkillery/liteparse)** — A fast, helpful, and open-source document parser _(⭐ 1)_
 
 [↑ Back to top](#contents)
 
@@ -667,19 +673,21 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Developer Tools and CLI
-
 - **[tldr-pages/tldr](https://github.com/tldr-pages/tldr)** — Collaborative cheatsheets for console commands 📚. _(⭐ 63k · Markdown)_
 - **[pi-hole/pi-hole](https://github.com/pi-hole/pi-hole)** — A black hole for Internet advertisements _(⭐ 59.5k · Shell)_
 - **[tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet)** — A list of cool features of Git and GitHub. _(⭐ 57.6k)_
 - **[PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)** — PowerShell for every system! _(⭐ 54.2k · C#)_
 - **[LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)** — 👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. _(⭐ 46.1k · JavaScript)_
 - **[google/zx](https://github.com/google/zx)** — A tool for writing better scripts _(⭐ 45.6k · JavaScript)_
+- **[sxyazi/yazi](https://github.com/sxyazi/yazi)** — 💥 Blazing fast terminal file manager written in Rust, based on async I/O. _(⭐ 39.9k · Rust)_
 - **[Kong/insomnia](https://github.com/Kong/insomnia)** — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. _(⭐ 39.7k · TypeScript)_
 - **[jqlang/jq](https://github.com/jqlang/jq)** — Command-line JSON processor _(⭐ 35k · C)_
 - **[agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps)** — 🖥 📊 🕹 🛠 A curated list of command line apps _(⭐ 19.8k · Shell)_
 - **[rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis)** — List of projects that provide terminal user interfaces _(⭐ 19.5k)_
 - **[fathyb/carbonyl](https://github.com/fathyb/carbonyl)** — Chromium running inside your terminal _(⭐ 19.2k · Rust)_
 - **[ClementTsang/bottom](https://github.com/ClementTsang/bottom)** — Yet another cross-platform graphical process/system monitor. _(⭐ 13.6k · Rust)_
+- **[max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)** — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows _(⭐ 5.6k · Rust)_
+- **[kunchenguid/no-mistakes](https://github.com/kunchenguid/no-mistakes)** — git push no-mistakes _(⭐ 3.9k · Go)_
 - **[toolleeo/awesome-cli-apps-in-a-csv](https://github.com/toolleeo/awesome-cli-apps-in-a-csv)** — The largest Awesome Curated list of command line programs (CLI/TUI) with source data organized into CSV files _(⭐ 2.5k · Python)_
 - **[bashly-framework/bashly](https://github.com/bashly-framework/bashly)** — Bash command line framework and CLI generator _(⭐ 2.4k · Ruby)_
 - **[abhixdd/ghgrab](https://github.com/abhixdd/ghgrab)** — A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI. _(⭐ 1.1k · Rust)_
@@ -696,7 +704,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Web, Frontend and UI
-
 - **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. _(⭐ 450.5k · TypeScript)_
 - **[awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)** — A list of Free Software network services and web applications which can be hosted on your own servers _(⭐ 301.2k)_
 - **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** — A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code. _(⭐ 117.5k · TypeScript)_
@@ -707,6 +714,8 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[twentyhq/twenty](https://github.com/twentyhq/twenty)** — The open alternative to Salesforce, designed for AI. _(⭐ 51.7k · TypeScript)_
 - **[dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps)** — :iphone: Collaborative List of Open-Source iOS Apps _(⭐ 50.9k)_
 - **[dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)** — Manually curated collection of resources for frontend web developers. _(⭐ 47.1k)_
+- **[firecrawl/open-lovable](https://github.com/firecrawl/open-lovable)** — 🔥 Clone and recreate any website as a modern React app in seconds _(⭐ 27k · TypeScript)_
+- **[JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** — Clone any website with one command using AI coding agents _(⭐ 22.5k · TypeScript)_
 - **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** — Let's use AI to Earn! _(⭐ 21.9k · TypeScript)_
 - **[docusealco/docuseal](https://github.com/docusealco/docuseal)** — Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ _(⭐ 17.3k · Ruby)_
 - **[gotify/server](https://github.com/gotify/server)** — A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) _(⭐ 15.2k · Go)_
@@ -726,12 +735,14 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## APIs, Backend and Databases
-
 - **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** — The Patterns of Scalable, Reliable, and Performant Large-Scale Systems _(⭐ 72k)_
 - **[jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)** — The Free Software Media System - Server Backend & API _(⭐ 53.7k · C#)_
+- **[keycloak/keycloak](https://github.com/keycloak/keycloak)** — Open Source Identity and Access Management For Modern Applications and Services _(⭐ 35.4k · Java)_
 - **[tursodatabase/turso](https://github.com/tursodatabase/turso)** — Turso is an in-process SQL database, compatible with SQLite. _(⭐ 22.2k · Rust)_
 - **[rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA)** — Free, Open Source, Self-Hosted WhatsApp API Gateway _(⭐ 10k · TypeScript)_
 - **[masterking32/MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN)** — Advanced DNS tunneling VPN for censorship bypass, optimized beyond DNSTT and SlipStream with low-overhead ARQ, resolver load balancing, high packet-loss stability and speed. _(⭐ 6.4k · Go)_
+- **[capcom6/android-sms-gateway](https://github.com/capcom6/android-sms-gateway)** — The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible. _(⭐ 4.9k · Kotlin)_
+- **[cberner/redb](https://github.com/cberner/redb)** — An embedded key-value database in pure Rust _(⭐ 4.6k · Rust)_
 - **[lakehq/sail](https://github.com/lakehq/sail)** — Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads. _(⭐ 3k · Rust)_
 - **[music-assistant/server](https://github.com/music-assistant/server)** — Music Assistant is a free, opensource Media library manager that connects to your streaming services and a wide range of connected speakers. The server is the beating heart, the core of Music Assistant and must run on an always-on device like a Raspberry Pi, a NAS or an Intel NUC or alike. _(⭐ 2.8k · Python)_
 - **[kiwiz/gkeepapi](https://github.com/kiwiz/gkeepapi)** — An unofficial client for the Google Keep API. _(⭐ 1.7k · Python)_
@@ -742,7 +753,6 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Privacy, Networking and Anti-Censorship
-
 - **[rclone/rclone](https://github.com/rclone/rclone)** — "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files _(⭐ 58k · Go)_
 - **[chen08209/FlClash](https://github.com/chen08209/FlClash)** — A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free. _(⭐ 43.5k · Dart)_
 - **[XTLS/Xray-core](https://github.com/XTLS/Xray-core)** — Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. _(⭐ 39.9k · Go)_
@@ -753,6 +763,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[netbirdio/netbird](https://github.com/netbirdio/netbird)** — Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls. _(⭐ 26.2k · Go)_
 - **[trojan-gfw/trojan](https://github.com/trojan-gfw/trojan)** — An unidentifiable mechanism that helps you bypass GFW. _(⭐ 19.7k · C++)_
 - **[getlantern/lantern](https://github.com/getlantern/lantern)** — Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux. _(⭐ 15.7k · Dart)_
+- **[simplex-chat/simplex-chat](https://github.com/simplex-chat/simplex-chat)** — SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱! _(⭐ 14.3k · Haskell)_
 - **[n0-computer/iroh](https://github.com/n0-computer/iroh)** — IP addresses break, dial keys instead. Modular networking stack in Rust. _(⭐ 10.8k · Rust)_
 - **[alireza0/s-ui](https://github.com/alireza0/s-ui)** — An advanced Web Panel • Built for SagerNet/Sing-Box _(⭐ 9.3k · Go)_
 - **[Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)** — Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device. _(⭐ 8.1k · Rust)_
@@ -761,9 +772,10 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Self-Hosting, DevOps and Infra
-
 - **[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)** — A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev _(⭐ 123.5k · HTML)_
+- **[grafana/grafana](https://github.com/grafana/grafana)** — The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. _(⭐ 75.1k · TypeScript)_
 - **[docker/awesome-compose](https://github.com/docker/awesome-compose)** — Awesome Docker Compose samples _(⭐ 45.6k · HTML)_
+- **[IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS)** — CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. _(⭐ 35.9k · Go)_
 - **[backstage/backstage](https://github.com/backstage/backstage)** — Backstage is an open framework for building developer portals _(⭐ 33.7k · TypeScript)_
 - **[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)** — Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬 _(⭐ 33.5k · Ruby)_
 - **[mattermost-community/focalboard](https://github.com/mattermost-community/focalboard)** — Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. _(⭐ 26.3k · TypeScript)_
@@ -805,21 +817,23 @@ My categorized GitHub stars — organized by topic for easy exploration.
 [↑ Back to top](#contents)
 
 ## Apps and Productivity
-
+- **[microsoft/PowerToys](https://github.com/microsoft/PowerToys)** — Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows _(⭐ 135.8k · C)_
 - **[RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** — The Secure CommsOS™ for mission-critical operations _(⭐ 45.7k · TypeScript)_
 - **[telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)** — Telegram Desktop messaging app _(⭐ 32.2k · C++)_
 - **[elder-plinius/G0DM0D3](https://github.com/elder-plinius/G0DM0D3)** — LIBERATED AI CHAT _(⭐ 8.4k · TypeScript)_
+- **[mauriceboe/TREK](https://github.com/mauriceboe/TREK)** — A self-hosted travel/trip planner with real-time collaboration, interactive maps, PWA support, SSO, budgets, packing lists, and more. _(⭐ 8.2k · TypeScript)_
 - **[gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser)** — 📂 Web File Browser _(⭐ 7.3k · Go)_
 - **[davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch)** — Autonomous experiment loop extension for pi _(⭐ 7.1k · TypeScript)_
 - **[sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy)** — a free and opensource app that lets you gain an unfair advantage _(⭐ 5.4k · JavaScript)_
+- **[every-app/open-seo](https://github.com/every-app/open-seo)** — Open source alternative to Semrush and Ahrefs _(⭐ 3.6k · TypeScript)_
 - **[krille-chan/fluffychat](https://github.com/krille-chan/fluffychat)** — The cutest instant messenger in the [matrix] _(⭐ 2.9k · Dart)_
+- **[sozercan/kaset](https://github.com/sozercan/kaset)** — 📻 The missing YouTube and YouTube Music macOS app _(⭐ 1.3k · Swift)_
 - **[browser-use/browser-harness-js](https://github.com/browser-use/browser-harness-js)** — Self-healing browser harness that enables LLMs to complete any task _(⭐ 465 · TypeScript)_
 - **[kingkillery/filebrowser](https://github.com/kingkillery/filebrowser)** — 📂 Web File Browser _(⭐ 1)_
 
 [↑ Back to top](#contents)
 
 ## Other
-
 - **[iptv-org/iptv](https://github.com/iptv-org/iptv)** — Collection of publicly available IPTV channels from all over the world _(⭐ 128.5k · TypeScript)_
 - **[chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11)** — Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. _(⭐ 68.1k · Assembly)_
 - **[virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)** — An AI Hedge Fund Team _(⭐ 60.5k · Python)_
@@ -874,6 +888,7 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[agno-agi/scout](https://github.com/agno-agi/scout)** — Open Source Company Brain _(⭐ 611 · Python)_
 - **[tsz-org/tsz](https://github.com/tsz-org/tsz)** — A performance-first TypeScript checker _(⭐ 513 · Rust)_
 - **[kitlangton/stack](https://github.com/kitlangton/stack)** _(⭐ 499 · TypeScript)_
+- **[Scottcjn/Rustchain](https://github.com/Scottcjn/Rustchain)** — DePIN for Vintage Hardware — Proof-of-Antiquity blockchain where old machines outmine new ones. AI-powered hardware fingerprinting, 15+ CPU architectures, Solana bridge (wRTC). $0 VC. _(⭐ 457 · Python)_
 - **[666ghj/MindSpider](https://github.com/666ghj/MindSpider)** — MindSpider：专为舆情分析设计的AI爬虫 _(⭐ 417 · Python)_
 - **[rc-chuah/Kali-Nethunter-In-Termux](https://github.com/rc-chuah/Kali-Nethunter-In-Termux)** — This is a script by which you can install Kali Nethunter (Kali Linux) in your termux application without rooted phone. _(⭐ 274 · Shell)_
 - **[danielmiessler/Ladder](https://github.com/danielmiessler/Ladder)** — A system for autonomous creation and optimization. _(⭐ 248 · TypeScript)_
@@ -882,7 +897,9 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[wesen/TreeMaker](https://github.com/wesen/TreeMaker)** — A Program for Origami Design _(⭐ 66 · C++)_
 - **[MistEO/ai-issue-analysis](https://github.com/MistEO/ai-issue-analysis)** _(⭐ 18)_
 - **[AbirHasan2005/Image-Exif](https://github.com/AbirHasan2005/Image-Exif)** — A python script for extracting/removing exif data from images by @AbirHasan2005 _(⭐ 14 · Python)_
+- **[KevinWu098/codebreaker](https://github.com/KevinWu098/codebreaker)** — 🏆 LA Hacks 2026 Grand Prize, 🥇 Cognition Company Challenge 1st Place Winner _(⭐ 9 · TypeScript)_
 - **[chenrui333/kafka-gitops](https://github.com/chenrui333/kafka-gitops)** — 🚀Manage Apache Kafka topics and generate ACLs through a desired state file. _(⭐ 5 · Java)_
+- **[caugner/telemetry-inbox-php](https://github.com/caugner/telemetry-inbox-php)** — A simple inbox for telemetry data. _(⭐ 5 · PHP)_
 - **[marketingplaythings/Blackhat-Marketing](https://github.com/marketingplaythings/Blackhat-Marketing)** — All about Blackhat Marketing _(⭐ 2)_
 - **[kingkillery/autoevals](https://github.com/kingkillery/autoevals)** — AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices. _(⭐ 1)_
 - **[kingkillery/hiring-without-whiteboards](https://github.com/kingkillery/hiring-without-whiteboards)** — ⭐️  Companies that don't have a broken hiring process _(⭐ 1)_
@@ -899,3 +916,4 @@ My categorized GitHub stars — organized by topic for easy exploration.
 - **[kingkillery/commonforms-pk](https://github.com/kingkillery/commonforms-pk)** — CommonForms — open models to auto-detect PDF form fields _(⭐ 1 · Python)_
 
 [↑ Back to top](#contents)
+
